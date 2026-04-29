@@ -1,13 +1,11 @@
-# Intelligence Optimizer Skill v2.0
-
-```
 ---
 name: intelligence-optimizer
 description: 人类智能优化学习系统 - 系统化收集→结构化→自动化训练
 trigger: /learn
 version: 2.0.0
 ---
-```
+
+# Intelligence Optimizer Skill v2.0
 
 ## 核心理念
 
